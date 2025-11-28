@@ -22,7 +22,8 @@ class LoginProvider extends ChangeNotifier {
               email: emailController.trim(),
               password: passwordController.trim(),
             )
-            .then((value) async {
+             
+              .then((value) async {
               String uid = value.user!.uid;
 
               final prefs = await SharedPreferences.getInstance();

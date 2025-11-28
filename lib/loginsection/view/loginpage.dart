@@ -18,34 +18,6 @@ class _LoginpageState extends State<Loginpage> {
   final TextEditingController _passwordController = TextEditingController();
   bool _obscuretext = true;
 
-  // Future<void> login(BuildContext context) async {
-  //   if (_formkey.currentState!.validate()) {
-  //     try {
-  //       await _auth
-  //           .signInWithEmailAndPassword(
-  //             email: _emailController.text.trim(),
-  //             password: _passwordController.text.trim(),
-  //           )
-  //           .then((value) async {
-  //             String uid = value.user!.uid;
-
-  //             final prefs = await SharedPreferences.getInstance();
-  //             await prefs.setString("userId", uid);
-
-  //             Navigator.pushAndRemoveUntil(
-  //               context,
-  //               MaterialPageRoute(builder: (context) => BottomNav()),
-  //               (route) => false,
-  //             );
-  //           });
-  //     } catch (e) {
-  //       ScaffoldMessenger.of(context).showSnackBar(
-  //         SnackBar(content: Text("Login failed: ${e.toString()}")),
-  //       );
-  //     }
-  //   }
-  // }
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(

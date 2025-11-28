@@ -22,38 +22,7 @@ class _SignuppageState extends State<Signuppage> {
   final TextEditingController _emailController = TextEditingController();
   final TextEditingController _phoneController = TextEditingController();
   final TextEditingController _passwordController = TextEditingController();
-
-  // Future<void> _signup() async {
-  //   if (_formkey.currentState!.validate()) {
-  //     try {
-  //       //  Create User with Email/Password
-
-  //       await _auth
-  //           .createUserWithEmailAndPassword(
-  //             email: _emailController.text.trim(),
-  //             password: _passwordController.text.trim(),
-  //           )
-  //           .then((UserCredential userCredential) async {
-  //             await _firestore
-  //                 .collection("users")
-  //                 .doc(userCredential.user!.uid)
-  //                 .set({
-  //                   "uid": userCredential.user!.uid,
-  //                   "name": _nameController.text.trim(),
-  //                   "phone": _phoneController.text.trim(),
-  //                   "email": _emailController.text.trim(),
-  //                 })
-  //                 .then((value) {
-  //                   Navigator.pop(context);
-  //                 });
-  //           });
-  //     } catch (e) {
-  //       ScaffoldMessenger.of(
-  //         context,
-  //       ).showSnackBar(SnackBar(content: Text("Error: $e")));
-  //     }
-  //   }
-  // }
+ final TextEditingController _confirmpasswordController = TextEditingController();
 
   @override
   Widget build(BuildContext context) {
@@ -150,7 +119,7 @@ class _SignuppageState extends State<Signuppage> {
                   //confirm password field
                   _buildTextField(
                     labelText: "Confirm Password",
-                    controller: TextEditingController(),
+                    controller: _confirmpasswordController,
                     prefixIcon: Icons.lock_outline,
                     isPassword: true,
                     validator: (value) {
